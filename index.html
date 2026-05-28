@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>JR ALAMGIR Game</title>
+
+  <link rel="stylesheet"
+  href="style.css">
+
+</head>
+<body>
+
+  <!-- Moving Name -->
+
+  <div class="name-animation">
+
+    👑 JR ALAMGIR 👑
+
+  </div>
+
+  <!-- Game Box -->
+
+  <div class="game">
+
+    <h1>
+      ✊ Rock Paper Scissors ✌️
+    </h1>
+
+    <!-- Score -->
+
+    <div class="score-board">
+
+      <div class="score">
+
+        <h2>Alamgir</h2>
+
+        <p id="userScore">0</p>
+
+      </div>
+
+      <div class="score">
+
+        <h2>Rohan</h2>
+
+        <p id="computerScore">0</p>
+
+      </div>
+
+    </div>
+
+    <!-- Turn -->
+
+    <h2 id="turnText">
+
+      🎯 Alamgir Turn
+
+    </h2>
+
+    <!-- Result -->
+
+    <h2 id="result">
+
+      Choose Your Move
+
+    </h2>
+
+    <!-- Buttons -->
+
+    <div class="choices">
+
+      <button class="choice"
+      data-choice="rock">
+
+        ✊
+
+      </button>
+
+      <button class="choice"
+      data-choice="paper">
+
+        ✋
+
+      </button>
+
+      <button class="choice"
+      data-choice="scissors">
+
+        ✌️
+
+      </button>
+
+    </div>
+
+    <!-- Restart -->
+
+    <button id="restartBtn">
+
+      Restart Game
+
+    </button>
+
+  </div>
+
+  <!-- Sounds -->
+
+  <audio id="clickSound"
+  src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"></audio>
+
+  <audio id="winSound"
+  src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>
+
+  <audio id="loseSound"
+  src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>
+
+  <audio id="drawSound"
+  src="https://assets.mixkit.co/active_storage/sfx/270/270-preview.mp3"></audio>
+
+  <script src="script.js"></script>
+  <!-- Background Music -->
+
+<audio id="bgMusic"
+autoplay
+loop>
+
+  <source
+  src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+  type="audio/mp3">
+
+</audio>
+
+</body>
+</html>
